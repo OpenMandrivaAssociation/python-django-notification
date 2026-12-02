@@ -2,13 +2,13 @@
 
 Name:           python-django-notification
 Version:	1.3.3
-Release:	1
+Release:	2
 Summary:        User notification management for the Django web framework
 
 
 Group:          Development/Python
 License:        MIT
-URL:            https://code.google.com/p/django-notification/
+URL:            https://github.com/jtauber-archive/django-notification
 Source0:	https://files.pythonhosted.org/packages/4c/9c/ea9717095f8a349a37ec620b1812879ebedbef4476f6cbdef72030038306/django-notification-1.3.3.tar.gz
 
 BuildArch:      noarch
